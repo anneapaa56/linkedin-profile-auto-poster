@@ -12,11 +12,11 @@
 
 ## Overview
 
-This project is a Python wrapper for the `bhansalisoft/linkedin-profile-poster` Apify Actor. **This Actor is an automation tool that posts messages to a LinkedIn profile; it is not a scraper.** The wrapper reads a message list and cookie array from local JSON files, runs the Actor, and saves any dataset records returned by the run to JSON.
+This project is a Python wrapper for the [bhansalisoft/linkedin-profile-poster](https://apify.com/bhansalisoft/linkedin-profile-poster) Apify Actor. **This Actor is an automation tool that posts messages to a LinkedIn profile; it is not a scraper.** The wrapper reads a message list and cookie array from local JSON files, runs the Actor, and saves any dataset records returned by the run to JSON.
 
 ### Features
 
-- Run the `bhansalisoft/linkedin-profile-poster` Apify Actor.
+- Run the [bhansalisoft/linkedin-profile-poster](https://apify.com/bhansalisoft/linkedin-profile-poster) Apify Actor.
 - Pass multiple messages through a JSON file; the Actor documentation says it selects a random unique message from the list.
 - Load the required LinkedIn cookie array from a local JSON file.
 - Wait for the automation Actor run to finish.
